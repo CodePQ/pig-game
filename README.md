@@ -18,7 +18,6 @@ You'll need Python 3.10 or newer.
 ```bash
 git clone https://github.com/CodePQ/pig-game.git
 cd pig-game
-python main.py
 ```
 
 ## Your Task
