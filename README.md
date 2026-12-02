@@ -16,8 +16,8 @@ A command-line dice game written in Python. This is the two-dice version of Pig 
 You'll need Python 3.10 or newer.
 
 ```bash
-git clone <repo-url>
-cd <repo-folder>
+git clone https://github.com/CodePQ/pig-game.git
+cd pig-game
 python main.py
 ```
 
